@@ -5,6 +5,8 @@ Template to start every new product (MVP) with the Keel framework.
 
 ## Inizia qui / Start here
 
+> **Anteprima 0.6 / 0.6 preview** · Il pacchetto e il marketplace usano lo stesso commit. Se hai già installato Keel, verifica che Claude Code mostri il plugin 0.6.0 e riapri la sessione. / The package and marketplace use the same commit. If you already have Keel installed, check that Claude Code shows plugin 0.6.0 and reopen the session.
+
 **Con Claude Code** (consigliato se è la prima volta) / **With Claude Code** (recommended if this is your first time):
 
 1. Crea una cartella vuota e apri Claude Code al suo interno. / Create an empty folder and open Claude Code in it.
@@ -17,12 +19,28 @@ Template to start every new product (MVP) with the Keel framework.
    e apre la prima pull request. / Type `/keel-new` followed by what you want to build: Claude creates the project from
    this template, asks a few questions and opens the first pull request.
 
-Poi / Then: `/keel-feature` per una nuova funzione / for a new feature, `/keel-fix` per un errore / for a bug,
-`/keel-done` per controllare tutto e aprire la PR / to check everything and open the PR, `/keel-help` per sapere a che
-punto sei / to see where you are. Se hai già creato un repository da questo template, aprilo in Claude Code e scrivi
-`/keel-new`: il progetto ti propone il plugin quando accetti la fiducia nella cartella. / If you already created a
-repository from this template, open it in Claude Code and type `/keel-new`: the project offers the plugin when you
-trust the folder.
+Se hai già creato il repository dal template, aprilo in Claude Code e usa `/keel-new` per configurarlo. Claude propone il plugin quando accetti la fiducia nella cartella.
+
+If you already created the repository from the template, open it in Claude Code and use `/keel-new` to set it up. Claude offers the plugin when you trust the folder.
+
+## Dopo la configurazione / After setup
+
+Descrivi la modifica in linguaggio naturale, per esempio «Aggiungi alla lista un pulsante per esportare i risultati filtrati». L'agente presenta il piano e aspetta la tua approvazione. Puoi correggerlo o annullarlo. Rispondi «Approvo» per avviare lo sviluppo. Dopo i controlli ricevi le prove e una PR in bozza o un riepilogo locale. Revisione e rilascio restano a una persona.
+
+Describe the change in plain language, for example “Add a button to export the filtered results”. The agent proposes a plan and waits for approval. You can revise or cancel it. Say “Approved” to start development. After verification you get evidence and a draft PR or local handoff. A person reviews and releases.
+
+| Claude Code | Italiano | English |
+|---|---|---|
+| `/keel-plan` | Solo piano, senza modifiche | Plan only, no edits |
+| `/keel-research`, `/keel-design` | Ricerca o confronto di soluzioni | Research or design options |
+| `/keel-build` | Esegui il piano concordato | Execute the agreed plan |
+| `/keel-feature`, `/keel-fix` | Nuova funzione o correzione | Feature or fix |
+| `/keel-verify`, `/keel-review` | Verifica o revisione | Verification or review |
+| `/keel-done`, `/keel-help` | Consegna o stato | Handoff or status |
+
+La modalità predefinita è `balanced`, con staging disattivato. Esegui `pnpm exec keel workflow` per leggere la configurazione. [Modalità e verifiche](.framework/methodology/workflow.it.md#modifiche-guidate).
+
+The default mode is `balanced` with staging off. Run `pnpm exec keel workflow` to inspect the policy. [Modes and verification](.framework/methodology/workflow.en.md#guided-changes).
 
 Con altri agenti (Codex, Cursor, Replit Agent) segui le sezioni qui sotto. / With other agents, follow the sections below.
 
@@ -55,7 +73,7 @@ Se ti hanno chiesto di usare questo template / If you were asked to use this tem
    ti chiede cosa costruire, se hai un design system (altrimenti usa Keel Admin UI) e i dati del brand,
    poi lancia `keel bootstrap`, verifica i controlli e apre la prima PR.
 
-Il framework è pubblico e si installa via HTTPS dal tag di rilascio: non servono chiavi SSH,
+Il framework è pubblico e si installa via HTTPS dal commit fissato in `package.json`: non servono chiavi SSH,
 deploy key o secret. Vedi la [guida](https://github.com/simocontini/Keel/blob/main/docs/getting-started.it.md).
 
 ## How to use it
@@ -64,7 +82,7 @@ deploy key o secret. Vedi la [guida](https://github.com/simocontini/Keel/blob/ma
 2. Open the new repository in your coding agent.
 3. The agent reads `AGENTS.md`, finds no `.framework/project.json` and runs the `bootstrap-mvp` skill.
 
-The framework is public and installs over HTTPS from its release tag, with no SSH key, deploy key or secret.
+The framework is public and installs over HTTPS from the commit pinned in `package.json`, with no SSH key, deploy key or secret.
 
 ## Prompt pronti / Ready prompts
 
@@ -83,6 +101,6 @@ Leggi AGENTS.md e segui la skill bootstrap-mvp. Voglio una dashboard admin per <
 
 ## Manutenzione del template
 
-Questa repository si rigenera con `keel init` dal framework. Per aggiornarla: cambia il tag
-del framework in `package.json` (`#vX.Y.Z`) e nella voce di `.framework/approved-dependencies.json`, esegui `pnpm install` e `pnpm exec keel sync`, poi apri una PR.
+Questa repository si rigenera con `keel init` dal framework. Per aggiornarla: cambia il riferimento
+del framework in `package.json` (tag `#vX.Y.Z` o SHA completo) e nella voce di `.framework/approved-dependencies.json`, esegui `pnpm install` e `pnpm exec keel sync`, controlla anche `AGENTS.md` e i template della specifica e della PR, che restano di proprietà del progetto. Apri una PR.
 Non sviluppare prodotti qui.
