@@ -25,9 +25,13 @@ If you already created the repository from the template, open it in Claude Code 
 
 ## Dopo la configurazione / After setup
 
-Descrivi la modifica in linguaggio naturale, per esempio «Aggiungi alla lista un pulsante per esportare i risultati filtrati». L'agente presenta il piano e aspetta la tua approvazione. Puoi correggerlo o annullarlo. Rispondi «Approvo» per avviare lo sviluppo. Dopo i controlli ricevi le prove e una PR in bozza o un riepilogo locale. Revisione e rilascio restano a una persona.
+Descrivi la modifica in linguaggio naturale, per esempio «Aggiungi alla lista un pulsante per esportare i risultati filtrati». Prima di chiederti conferma, l’agente mostra il piano completo con file, attività, dipendenze, rischi, ripristino e una prova per ogni criterio. Puoi correggerlo o annullarlo. Rispondi «Approvo» per avviare lo sviluppo. Dopo i controlli ricevi le prove e una PR in bozza o un riepilogo locale. Revisione e rilascio restano a una persona.
 
-Describe the change in plain language, for example “Add a button to export the filtered results”. The agent proposes a plan and waits for approval. You can revise or cancel it. Say “Approved” to start development. After verification you get evidence and a draft PR or local handoff. A person reviews and releases.
+Describe the change in plain language, for example “Add a button to export the filtered results”. Before asking for approval, the agent shows the complete plan with files, tasks, dependencies, risks, rollback and a proof for each criterion. You can revise or cancel it. Say “Approved” to start development. After verification you get evidence and a draft PR or local handoff. A person reviews and releases.
+
+Dopo il consenso l’agente salva la stessa revisione nella specifica della funzionalità. Se il perimetro cambia, ti mostra le differenze e richiede una nuova conferma. Un’attività aperta, un criterio senza prova o un file fuori piano bloccano la consegna. [Formato e aggiornamento](.framework/methodology/workflow.it.md#piani-verificabili).
+
+After approval the agent saves the same revision in the feature spec. Scope changes require a visible diff and fresh consent. An open task, an uncovered criterion or an unplanned file blocks handoff. [Format and upgrade](.framework/methodology/workflow.en.md#verified-plans).
 
 | Claude Code | Italiano | English |
 |---|---|---|
