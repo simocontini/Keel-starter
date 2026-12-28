@@ -3,10 +3,10 @@
     {
       "name": "@keel/ai-framework",
       "section": "devDependencies",
-      "spec": "git+https://github.com/simocontini/Keel.git#v0.5.0",
-      "reason": "Keel AI framework, installed over HTTPS from the public repository at the v0.5.0 release tag",
-      "approvedBy": "simocontini",
-      "date": "2026-12-12"
+      "spec": "git+https://github.com/simocontini/Keel.git#d00077fd0c68c5e3ec2ed0d3ab227aa210073726",
+      "reason": "Review the guided Keel workflow and Claude plugin at one immutable revision before release. See ADR 0001.",
+      "approvedBy": "pending CODEOWNERS review",
+      "date": "2026-12-28"
     }
   ]
 }

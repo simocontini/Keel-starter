@@ -32,5 +32,9 @@
   },
   "project": {
     "required": true
+  },
+  "workflow": {
+    "mode": "balanced",
+    "staging": "off"
   }
 }

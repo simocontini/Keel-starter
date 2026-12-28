@@ -5,6 +5,10 @@ All notable changes to this project. Format: Keep a Changelog; versioning: SemVe
 ## [Unreleased]
 
 ### Added
+- Guided changes in plain language. The default balanced mode waits for plan approval before editing. The agent runs checks, collects runtime evidence and hands over a draft PR or local summary for human review.
+- The package and Claude marketplace use the same Keel 0.6 preview commit (`d00077fd0c68c5e3ec2ed0d3ab227aa210073726`). The refreshed skills, policy, feature and PR templates are available after setup. Production remains a human decision.
+
+### Added
 - CI stays green in this template repository before the bootstrap: the job sets `FRAMEWORK_TEMPLATE_REPOSITORY` from `github.event.repository.is_template`, so the `project` gate accepts the missing `.framework/project.json` here and still requires it in products. A placeholder `test` script runs until `keel bootstrap` replaces it.
 ### Changed
 - Framework on the `v0.5.0` release tag (869d38f), installed over HTTPS. `.claude/settings.json` pins the Keel marketplace to `v0.5.0`. `keel bootstrap` puts the product name in the web app and starts the product's own `CHANGELOG.md`, `keel status` shows one notice for missing optional skill sets, and `bootstrap-mvp` guides the GitHub step for beginners or lets the user stay local.
