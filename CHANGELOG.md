@@ -5,13 +5,12 @@ All notable changes to this project. Format: Keep a Changelog; versioning: SemVe
 ## [Unreleased]
 
 ### Added
-- Verified plans at Keel revision `43849dcc809953214c68cbaca51ceeeef382a385`. The starter and Claude marketplace use the same revision. Review the complete plan before consent, then link each task and criterion to a named test and the observed result.
+- Verified plans. Review the complete plan before approval, then link each task and acceptance criterion to a named test and the observed result.
 - Guided changes in plain language. The default balanced mode waits for plan approval before editing. The agent runs checks, collects runtime evidence and hands over a draft PR or local summary for human review.
-- The package and Claude marketplace use the same Keel 0.6 preview commit (`d00077fd0c68c5e3ec2ed0d3ab227aa210073726`). The refreshed skills, policy, feature and PR templates are available after setup. Production remains a human decision.
-
-### Added
 - CI stays green in this template repository before the bootstrap: the job sets `FRAMEWORK_TEMPLATE_REPOSITORY` from `github.event.repository.is_template`, so the `project` gate accepts the missing `.framework/project.json` here and still requires it in products. A placeholder `test` script runs until `keel bootstrap` replaces it.
+
 ### Changed
+- The framework package and the Claude Code marketplace now use the official [Keel v0.6.0 release](https://github.com/simocontini/Keel/releases/tag/v0.6.0). The lockfile records the exact commit for reproducible installs.
 - Framework on the `v0.5.0` release tag (869d38f), installed over HTTPS. `.claude/settings.json` pins the Keel marketplace to `v0.5.0`. `keel bootstrap` puts the product name in the web app and starts the product's own `CHANGELOG.md`, `keel status` shows one notice for missing optional skill sets, and `bootstrap-mvp` guides the GitHub step for beginners or lets the user stay local.
 - Framework pinned to 09fce73, which adds the `keel` Claude Code plugin: `.claude/settings.json` enables `keel@keel` next to `keel-guard@keel`, and Claude Code takes the Keel skills from the plugin, so `keel sync` removed `.claude/skills/`. Codex, Cursor, Copilot and Replit keep `.agents/skills/`. `AGENTS.md` points Claude Code to `/keel-new` for the bootstrap, and the README opens with "Inizia qui" / "Start here".
 - Framework pinned to 15ac84e, which adds the `write-spec`, `plan-work`, `verify-done`, `review-change`, `adopt-keel` and `update-dependency` skills. `AGENTS.md` calls them, and the spec template numbers its acceptance criteria and has an optional Plan section, so the plan stays inside the one spec.

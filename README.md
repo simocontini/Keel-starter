@@ -5,7 +5,9 @@ Template to start every new product (MVP) with the Keel framework.
 
 ## Inizia qui / Start here
 
-> **Anteprima 0.6 / 0.6 preview** · Il pacchetto e il marketplace usano lo stesso commit. Se hai già installato Keel, verifica che Claude Code mostri il plugin 0.6.0 e riapri la sessione. / The package and marketplace use the same commit. If you already have Keel installed, check that Claude Code shows plugin 0.6.0 and reopen the session.
+> **[Keel v0.6.0](https://github.com/simocontini/Keel/releases/tag/v0.6.0)** · Il pacchetto e il marketplace di Claude Code usano lo stesso tag. / The package and the Claude Code marketplace use the same release tag.
+>
+> Se hai già installato Keel, verifica che Claude Code mostri il plugin 0.6.0 e riapri la sessione. / If you already have Keel installed, check that Claude Code shows plugin 0.6.0 and reopen the session.
 
 **Con Claude Code** (consigliato se è la prima volta) / **With Claude Code** (recommended if this is your first time):
 
@@ -77,7 +79,7 @@ Se ti hanno chiesto di usare questo template / If you were asked to use this tem
    ti chiede cosa costruire, se hai un design system (altrimenti usa Keel Admin UI) e i dati del brand,
    poi lancia `keel bootstrap`, verifica i controlli e apre la prima PR.
 
-Il framework è pubblico e si installa via HTTPS dal commit fissato in `package.json`: non servono chiavi SSH,
+Il framework è pubblico e si installa via HTTPS dal tag indicato in `package.json`. Non servono chiavi SSH,
 deploy key o secret. Vedi la [guida](https://github.com/simocontini/Keel/blob/main/docs/getting-started.it.md).
 
 ## How to use it
@@ -86,7 +88,7 @@ deploy key o secret. Vedi la [guida](https://github.com/simocontini/Keel/blob/ma
 2. Open the new repository in your coding agent.
 3. The agent reads `AGENTS.md`, finds no `.framework/project.json` and runs the `bootstrap-mvp` skill.
 
-The framework is public and installs over HTTPS from the commit pinned in `package.json`, with no SSH key, deploy key or secret.
+The framework is public and installs over HTTPS from the release tag pinned in `package.json`, with no SSH key, deploy key or secret.
 
 ## Prompt pronti / Ready prompts
 
