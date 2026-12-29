@@ -5,6 +5,7 @@ All notable changes to this project. Format: Keep a Changelog; versioning: SemVe
 ## [Unreleased]
 
 ### Added
+- Verified plans at Keel revision `43849dcc809953214c68cbaca51ceeeef382a385`. The starter and Claude marketplace use the same revision. Review the complete plan before consent, then link each task and criterion to a named test and the observed result.
 - Guided changes in plain language. The default balanced mode waits for plan approval before editing. The agent runs checks, collects runtime evidence and hands over a draft PR or local summary for human review.
 - The package and Claude marketplace use the same Keel 0.6 preview commit (`d00077fd0c68c5e3ec2ed0d3ab227aa210073726`). The refreshed skills, policy, feature and PR templates are available after setup. Production remains a human decision.
 
