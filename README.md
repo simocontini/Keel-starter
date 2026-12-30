@@ -5,9 +5,9 @@ Template to start every new product (MVP) with the Keel framework.
 
 ## Inizia qui / Start here
 
-> **[Keel v0.6.0](https://github.com/simocontini/Keel/releases/tag/v0.6.0)** · Il pacchetto e il marketplace di Claude Code usano lo stesso tag. / The package and the Claude Code marketplace use the same release tag.
+> **[Keel v0.6.1](https://github.com/simocontini/Keel/releases/tag/v0.6.1)** · Il pacchetto e il marketplace di Claude Code usano lo stesso tag. / The package and the Claude Code marketplace use the same release tag.
 >
-> Se hai già installato Keel, verifica che Claude Code mostri il plugin 0.6.0 e riapri la sessione. / If you already have Keel installed, check that Claude Code shows plugin 0.6.0 and reopen the session.
+> Se hai già installato Keel, verifica che Claude Code mostri il plugin 0.6.1 e riapri la sessione. / If you already have Keel installed, check that Claude Code shows plugin 0.6.1 and reopen the session.
 
 **Con Claude Code** (consigliato se è la prima volta) / **With Claude Code** (recommended if this is your first time):
 
@@ -104,6 +104,12 @@ Da un repository creato con **Use this template** e aperto nell'agente (Replit: 
 ```text
 Leggi AGENTS.md e segui la skill bootstrap-mvp. Voglio una dashboard admin per <chi la usa>.
 ```
+
+## Licenza / Licence
+
+Keel e questo template sono distribuiti con licenza MIT; il testo è in `.framework/LICENSE`. Il file non sta nella radice perché il codice del prodotto che crei è tuo e la sua licenza la scegli tu. Conserva `.framework/LICENSE` e i `NOTICE.md`.
+
+Keel and this template are released under the MIT licence; the text is in `.framework/LICENSE`. It is not in the root because the code of the product you create is yours, and you choose its licence. Keep `.framework/LICENSE` and the `NOTICE.md` files.
 
 ## Manutenzione del template
 
