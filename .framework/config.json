@@ -36,5 +36,8 @@
   "workflow": {
     "mode": "balanced",
     "staging": "off"
+  },
+  "tests": {
+    "requireResults": true
   }
 }
