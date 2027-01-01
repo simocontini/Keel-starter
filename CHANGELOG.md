@@ -10,7 +10,7 @@ All notable changes to this project. Format: Keep a Changelog; versioning: SemVe
 - CI stays green in this template repository before the bootstrap: the job sets `FRAMEWORK_TEMPLATE_REPOSITORY` from `github.event.repository.is_template`, so the `project` gate accepts the missing `.framework/project.json` here and still requires it in products. A placeholder `test` script runs until `keel bootstrap` replaces it.
 
 ### Changed
-- Framework on [Keel v0.9.0](https://github.com/simocontini/Keel/blob/v0.9.0/docs/releases/v0.9.0.en.md).
+- Framework on [Keel v0.9.0](https://github.com/simocontini/Keel/blob/v0.9.0/docs/releases/v0.9.0.en.md). `AGENTS.md` sends small changes to the `small-change` skill.
 - Framework on [Keel v0.8.0](https://github.com/simocontini/Keel/blob/v0.8.0/docs/releases/v0.8.0.en.md).
 - Framework on [Keel v0.7.0](https://github.com/simocontini/Keel/blob/v0.7.0/docs/releases/v0.7.0.en.md).
 - Framework on [Keel v0.6.1](https://github.com/simocontini/Keel/blob/v0.6.1/docs/releases/v0.6.1.en.md). A pull request can no longer switch off its own checks, `keel bootstrap --owner` writes the product's code owner instead of `@simocontini`, and the MIT licence is in `.framework/LICENSE`, so it does not appear to cover the product.
