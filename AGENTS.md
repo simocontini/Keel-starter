@@ -43,4 +43,4 @@ Use the project's declared package scripts and run `pnpm exec keel-check all --b
 
 <Describe the product, its users, key domain invariants and decisions in this section.>
 
-Framework v0.8.0. Use the procedure skills installed by Keel for recurring spec, planning, feature, endpoint, migration, test-first, debugging, verification, review, refactoring, dependency, documentation and security work.
+Framework v0.9.0. Use the procedure skills installed by Keel for recurring spec, planning, feature, endpoint, migration, test-first, debugging, verification, review, refactoring, dependency, documentation and security work.
