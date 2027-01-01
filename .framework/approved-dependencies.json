@@ -3,10 +3,18 @@
     {
       "name": "@keel/ai-framework",
       "section": "devDependencies",
-      "spec": "git+https://github.com/simocontini/Keel.git#v0.6.1",
-      "reason": "Use the official Keel v0.6.1 tag for the framework and the Claude marketplace. See ADR 0001.",
+      "spec": "git+https://github.com/simocontini/Keel.git#v0.7.0",
+      "reason": "Use the official Keel v0.7.0 tag for the framework and the Claude marketplace. See ADR 0001.",
       "approvedBy": "@simocontini",
-      "date": "2026-12-30"
+      "date": "2027-01-01"
+    },
+    {
+      "name": "eslint",
+      "section": "devDependencies",
+      "spec": "^10.17.0",
+      "reason": "Range that Keel v0.7.0 installs and tests with.",
+      "approvedBy": "@simocontini",
+      "date": "2027-01-01"
     }
   ]
 }
