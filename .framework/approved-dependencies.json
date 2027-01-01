@@ -3,8 +3,8 @@
     {
       "name": "@keel/ai-framework",
       "section": "devDependencies",
-      "spec": "git+https://github.com/simocontini/Keel.git#v0.7.0",
-      "reason": "Use the official Keel v0.7.0 tag for the framework and the Claude marketplace. See ADR 0001.",
+      "spec": "git+https://github.com/simocontini/Keel.git#v0.8.0",
+      "reason": "Use the official Keel v0.8.0 tag for the framework and the Claude marketplace. See ADR 0001.",
       "approvedBy": "@simocontini",
       "date": "2027-01-01"
     },

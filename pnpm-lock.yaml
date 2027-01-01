@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@keel/ai-framework':
-        specifier: git+https://github.com/simocontini/Keel.git#v0.7.0
-        version: https://codeload.github.com/simocontini/Keel/tar.gz/f8b9956f8bcee6a9b7ad6237c19145f5b6f86672(eslint@10.17.0)(typescript@5.9.3)
+        specifier: git+https://github.com/simocontini/Keel.git#v0.8.0
+        version: https://codeload.github.com/simocontini/Keel/tar.gz/ce4b8c42941f160655a551015b8fbdbb05d682e7(eslint@10.17.0)(typescript@5.9.3)
       eslint:
         specifier: ^10.17.0
         version: 10.17.0
@@ -87,9 +87,9 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
-  '@keel/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/f8b9956f8bcee6a9b7ad6237c19145f5b6f86672':
-    resolution: {tarball: https://codeload.github.com/simocontini/Keel/tar.gz/f8b9956f8bcee6a9b7ad6237c19145f5b6f86672}
-    version: 0.7.0
+  '@keel/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/ce4b8c42941f160655a551015b8fbdbb05d682e7':
+    resolution: {tarball: https://codeload.github.com/simocontini/Keel/tar.gz/ce4b8c42941f160655a551015b8fbdbb05d682e7}
+    version: 0.8.0
     engines: {node: '>=22.18'}
     hasBin: true
     peerDependencies:
@@ -634,7 +634,7 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
-  '@keel/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/f8b9956f8bcee6a9b7ad6237c19145f5b6f86672(eslint@10.17.0)(typescript@5.9.3)':
+  '@keel/ai-framework@https://codeload.github.com/simocontini/Keel/tar.gz/ce4b8c42941f160655a551015b8fbdbb05d682e7(eslint@10.17.0)(typescript@5.9.3)':
     dependencies:
       ajv: 8.20.0
       ajv-formats: 3.0.1(ajv@8.20.0)
