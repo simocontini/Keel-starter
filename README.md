@@ -5,9 +5,9 @@ Template to start every new product (MVP) with the Keel framework.
 
 ## Inizia qui / Start here
 
-> **[Keel v0.7.0](https://github.com/simocontini/Keel/releases/tag/v0.7.0)** · Il pacchetto e il marketplace di Claude Code usano lo stesso tag. / The package and the Claude Code marketplace use the same release tag.
+> **[Keel v0.8.0](https://github.com/simocontini/Keel/releases/tag/v0.8.0)** · Il pacchetto e il marketplace di Claude Code usano lo stesso tag. / The package and the Claude Code marketplace use the same release tag.
 >
-> Se hai già installato Keel, verifica che Claude Code mostri il plugin 0.7.0 e riapri la sessione. / If you already have Keel installed, check that Claude Code shows plugin 0.7.0 and reopen the session.
+> Se hai già installato Keel, verifica che Claude Code mostri il plugin 0.8.0 e riapri la sessione. / If you already have Keel installed, check that Claude Code shows plugin 0.8.0 and reopen the session.
 
 **Con Claude Code** (consigliato se è la prima volta) / **With Claude Code** (recommended if this is your first time):
 

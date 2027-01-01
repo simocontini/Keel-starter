@@ -31,7 +31,7 @@ When in doubt, pick the higher class. The class is written in the PR template.
 | 3 | Test first | Write tests that express the acceptance criteria and fail now. Bugs: a test that reproduces the bug. Refactoring: characterization tests. | Failing tests committed before the implementation (review of commit order) |
 | 4 | Implement | Smallest change that makes the tests pass, respecting layers, naming, complexity and comments. | Code (eslint, typecheck) |
 | 5 | Verify | Run everything locally, then in CI: typecheck, lint, tests, contract freshness, `keel-check all`. Never bypass a gate (SEC-A3). | Green CI run (ci-policy) |
-| 6 | Document | Feature doc, CHANGELOG, README/commands, glossary, ADR status; or an explicit `Docs-Impact: none - <reason>`. | Docs diff (`keel-check docs`) |
+| 6 | Document | Feature doc, CHANGELOG, README/commands, glossary, ADR status; or a `DOC-1` exception. | Docs diff (`keel-check docs`) |
 | 7 | Human review | A human reviews the PR against the template checklist. Agents never approve or merge their own PR. | Approved PR (branch protection) |
 | 8 | Release | Merge, deploy through the pipeline, run migrations through the runner, watch errors. Production actions need human confirmation. | Release note / deploy log (review) |
 | 9 | Learn | Anything surprising becomes a rule, a test, a lint, a skill update or a `docs/lessons/` entry. | Follow-up PR or issue (review) |
@@ -120,12 +120,12 @@ Rollback: Restore the static page.
 - R1 | Initial counter.
 
 ## Evidence
-- P1 | R1 | pass | Named test passed and Chromium showed zero on reload.
+- P1 | R1 | observed | Chromium showed zero on reload.
 ```
 
 - Keep one row per line. Separate columns with a single vertical bar. Use commas for lists. Name every changed path exactly, including docs, tests, generated files, deleted files and both sides of renames. The plan itself is implicit.
 - Task columns are ID, criterion numbers, earlier dependencies or a dash, paths and action. Proof columns are ID, criterion numbers, tracked JS/TS test or spec file, literal `it` or `test` title, command and expected outcome. One proof may cover several criteria if it exercises all of them. Include real runtime steps for interactive work.
-- Record one result per proof with its ID, revision, status and observation. Only `pass` allows handoff. Do not mark an unrun, blocked or failed check as passed. Resume at the first unverified task whose dependencies are satisfied.
+- With `tests.requireResults: true` the result of each proof comes from the JSON report of the test run. `keel-check evidence` blocks a named test that failed, was skipped or did not run, and puts criterion, expected value and assertions side by side in the summary of the CI run. The Evidence section then holds only runtime observations, with the status `observed`. Without reports record one result per proof with its ID, revision, status and observation. Only `pass` allows handoff. Do not mark an unrun, blocked or failed check as passed. Resume at the first unverified task whose dependencies are satisfied.
 - For a new agreement show the difference, explain why, obtain consent and append the next reason, for example `- R2 | Add keyboard reset.` Keep previous reasons unchanged. Clear old results and verify all proofs against R2. Progress ticks and evidence alone need no revision. The check compares successive Git versions, including intermediate commits. A later entry cannot silently excuse an earlier rewrite.
 - Run `pnpm exec keel-check specs --base origin/main` on committed work to see omissions. An unfinished plan blocks delivery by design. After completing all tasks, run `pnpm exec keel workflow ready --base origin/main` on the clean commit. Use the actual target branch. Commands in Markdown are descriptive. Keel never runs them. Reviewers verify consent, test relevance and actual results separately.
 
